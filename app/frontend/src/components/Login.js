@@ -121,13 +121,12 @@ const Login = ({ onLogin }) => {
 
             <div>
               <label htmlFor="spoc_email" className="block text-sm font-medium text-slate-300 mb-2">
-                MongoDB SPOC Email
+                MongoDB SPOC Email <span className="text-slate-500 font-normal">(optional)</span>
               </label>
               <input
                 id="spoc_email"
                 name="spoc_email"
                 type="email"
-                required
                 data-testid="login-spoc-email-input"
                 className="w-full bg-slate-950 border border-slate-800 text-slate-50 placeholder:text-slate-500 focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 rounded-md px-4 py-2 outline-none transition-all"
                 placeholder="spoc@mongodb.com"

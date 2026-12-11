@@ -57,7 +57,7 @@ export async function upsertUserProfile(db, data) {
         organization_name,
         customer_name,
         email,
-        spoc,
+        ...(spoc ? { spoc } : {}),
         updated_at: now,
         last_login_at: now,
         last_ip: ip,
